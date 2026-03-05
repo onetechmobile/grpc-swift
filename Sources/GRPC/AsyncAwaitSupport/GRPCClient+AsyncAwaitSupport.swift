@@ -402,7 +402,6 @@ extension GRPCClient {
 
 @available(macOS 10.15, iOS 13, tvOS 13, watchOS 6, *)
 extension GRPCClient {
-  @inlinable
   internal func perform<
     Request: Sendable,
     Response: Sendable,
@@ -433,7 +432,6 @@ extension GRPCClient {
     }
   }
 
-  @inlinable
   internal func perform<
     Request: Sendable,
     Response: Sendable,
